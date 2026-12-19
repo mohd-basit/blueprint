@@ -1,0 +1,1960 @@
+{
+ "design": [
+  {
+   "id": "become",
+   "title": "hb_become_title",
+   "blurb": "hb_become_blurb",
+   "tool": "checklist",
+   "sections": [
+    {
+     "heading": "hb_become_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_become_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_become_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_become_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_become_1_4"
+      },
+      {
+       "kind": null,
+       "key": "hb_become_1_5"
+      },
+      {
+       "kind": null,
+       "key": "hb_become_1_6"
+      }
+     ]
+    },
+    {
+     "heading": "hb_become_2",
+     "lines": [
+      {
+       "kind": "do",
+       "key": "hb_become_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_become_2_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_become_2_3"
+      },
+      {
+       "kind": "do",
+       "key": "hb_become_2_4"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_become_2_5"
+      }
+     ]
+    },
+    {
+     "heading": "hb_become_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_become_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_become_3_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_become_3_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_become_3_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_become_4",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_become_4_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_become_4_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_become_4_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "process",
+   "title": "hb_process_title",
+   "blurb": "hb_process_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_process_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_process_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_process_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_process_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_process_1_4"
+      },
+      {
+       "kind": null,
+       "key": "hb_process_1_5"
+      }
+     ]
+    },
+    {
+     "heading": "hb_process_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_process_2_1"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_process_2_2"
+      }
+     ]
+    },
+    {
+     "heading": "hb_process_3",
+     "lines": [
+      {
+       "kind": "do",
+       "key": "hb_process_3_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_process_3_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_process_3_3"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_process_3_4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "masters",
+   "title": "hb_masters_title",
+   "blurb": "hb_masters_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_masters_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_1_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_masters_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_2_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_masters_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_3_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_masters_4",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_4_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_masters_5",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_5_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_masters_6",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_6_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_masters_7",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_7_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_masters_8",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_8_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_masters_9",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_9_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_masters_10",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_masters_10_1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rams",
+   "title": "hb_rams_title",
+   "blurb": "hb_rams_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_rams_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_rams_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_rams_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_rams_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_rams_1_4"
+      },
+      {
+       "kind": null,
+       "key": "hb_rams_1_5"
+      },
+      {
+       "kind": null,
+       "key": "hb_rams_1_6"
+      },
+      {
+       "kind": null,
+       "key": "hb_rams_1_7"
+      },
+      {
+       "kind": null,
+       "key": "hb_rams_1_8"
+      },
+      {
+       "kind": null,
+       "key": "hb_rams_1_9"
+      },
+      {
+       "kind": null,
+       "key": "hb_rams_1_10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": "hb_research_title",
+   "blurb": "hb_research_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_research_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_research_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_research_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_research_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_research_1_4"
+      },
+      {
+       "kind": null,
+       "key": "hb_research_1_5"
+      }
+     ]
+    },
+    {
+     "heading": "hb_research_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_research_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_research_2_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_research_2_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_research_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_research_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_research_3_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_research_3_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_research_4",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_research_4_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_research_4_2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interviews",
+   "title": "hb_interviews_title",
+   "blurb": "hb_interviews_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_interviews_1",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_interviews_1_1"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_interviews_1_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_interviews_1_3"
+      },
+      {
+       "kind": "do",
+       "key": "hb_interviews_1_4"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_interviews_1_5"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_interviews_1_6"
+      }
+     ]
+    },
+    {
+     "heading": "hb_interviews_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_interviews_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_interviews_2_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_interviews_2_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_interviews_2_4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usability",
+   "title": "hb_usability_title",
+   "blurb": "hb_usability_blurb",
+   "tool": "checklist",
+   "sections": [
+    {
+     "heading": "hb_usability_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_usability_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_usability_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_usability_1_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_usability_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_usability_2_1"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_usability_2_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_usability_2_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_usability_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_usability_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_usability_3_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_usability_3_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synthesis",
+   "title": "hb_synthesis_title",
+   "blurb": "hb_synthesis_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_synthesis_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_synthesis_1_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_synthesis_1_2"
+      }
+     ]
+    },
+    {
+     "heading": "hb_synthesis_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_synthesis_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_synthesis_2_2"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_synthesis_2_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_synthesis_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_synthesis_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_synthesis_3_2"
+      }
+     ]
+    },
+    {
+     "heading": "hb_synthesis_4",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_synthesis_4_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_synthesis_4_2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "metrics",
+   "title": "hb_metrics_title",
+   "blurb": "hb_metrics_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_metrics_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_metrics_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_metrics_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_metrics_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_metrics_1_4"
+      },
+      {
+       "kind": null,
+       "key": "hb_metrics_1_5"
+      }
+     ]
+    },
+    {
+     "heading": "hb_metrics_2",
+     "lines": [
+      {
+       "kind": "do",
+       "key": "hb_metrics_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_metrics_2_2"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_metrics_2_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apply",
+   "title": "hb_apply_title",
+   "blurb": "hb_apply_blurb",
+   "tool": "checklist",
+   "sections": [
+    {
+     "heading": "hb_apply_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_apply_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_apply_1_2"
+      }
+     ]
+    },
+    {
+     "heading": "hb_apply_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_apply_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_apply_2_2"
+      }
+     ]
+    },
+    {
+     "heading": "hb_apply_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_apply_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_apply_3_2"
+      }
+     ]
+    },
+    {
+     "heading": "hb_apply_4",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_apply_4_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_apply_4_2"
+      }
+     ]
+    },
+    {
+     "heading": "hb_apply_5",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_apply_5_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_apply_6",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_apply_6_1"
+      }
+     ]
+    },
+    {
+     "heading": "hb_apply_7",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_apply_7_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_apply_7_2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "principles",
+   "title": "hb_principles_title",
+   "blurb": "hb_principles_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_principles_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_principles_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_principles_1_2"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_principles_1_3"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_principles_1_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_principles_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_principles_2_1"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_principles_2_2"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_principles_2_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_principles_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_principles_3_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_principles_3_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_principles_3_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_principles_4",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_principles_4_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_principles_4_2"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_principles_4_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heuristics",
+   "title": "hb_heuristics_title",
+   "blurb": "hb_heuristics_blurb",
+   "tool": "checklist",
+   "sections": [
+    {
+     "heading": "hb_heuristics_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_heuristics_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_heuristics_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_heuristics_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_heuristics_1_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_heuristics_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_heuristics_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_heuristics_2_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_heuristics_2_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_heuristics_2_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_heuristics_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_heuristics_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_heuristics_3_2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hierarchy",
+   "title": "hb_hierarchy_title",
+   "blurb": "hb_hierarchy_blurb",
+   "tool": "grid",
+   "sections": [
+    {
+     "heading": "hb_hierarchy_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_hierarchy_1_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_hierarchy_1_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_hierarchy_1_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_hierarchy_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_hierarchy_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_hierarchy_2_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_hierarchy_2_3"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_hierarchy_2_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_hierarchy_3",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_hierarchy_3_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_hierarchy_3_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_hierarchy_3_3"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_hierarchy_3_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_hierarchy_4",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_hierarchy_4_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_hierarchy_4_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_hierarchy_4_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "type",
+   "title": "hb_type_title",
+   "blurb": "hb_type_blurb",
+   "tool": "type",
+   "sections": [
+    {
+     "heading": "hb_type_1",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_type_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_type_1_2"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_type_1_3"
+      },
+      {
+       "kind": "do",
+       "key": "hb_type_1_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_type_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_type_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_type_2_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_type_2_3"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_type_2_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_type_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_type_3_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_type_3_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_type_3_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "title": "hb_colour_title",
+   "blurb": "hb_colour_blurb",
+   "tool": "palette",
+   "sections": [
+    {
+     "heading": "hb_colour_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_colour_1_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_colour_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_colour_1_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_colour_2",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_colour_2_1"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_colour_2_2"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_colour_2_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_colour_3",
+     "lines": [
+      {
+       "kind": "avoid",
+       "key": "hb_colour_3_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_colour_3_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_colour_3_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mobile",
+   "title": "hb_mobile_title",
+   "blurb": "hb_mobile_blurb",
+   "tool": "screen",
+   "sections": [
+    {
+     "heading": "hb_mobile_1",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_mobile_1_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_mobile_1_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_mobile_1_3"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_mobile_1_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_mobile_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_mobile_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_mobile_2_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_mobile_2_3"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_mobile_2_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_mobile_3",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_mobile_3_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_mobile_3_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_mobile_3_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motion",
+   "title": "hb_motion_title",
+   "blurb": "hb_motion_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_motion_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_motion_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_motion_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_motion_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_motion_1_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_motion_2",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_motion_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_motion_2_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_motion_2_3"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_motion_2_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_motion_3",
+     "lines": [
+      {
+       "kind": "do",
+       "key": "hb_motion_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_motion_3_2"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_motion_3_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "states",
+   "title": "hb_states_title",
+   "blurb": "hb_states_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_states_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_states_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_states_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_states_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_states_1_4"
+      },
+      {
+       "kind": null,
+       "key": "hb_states_1_5"
+      },
+      {
+       "kind": null,
+       "key": "hb_states_1_6"
+      }
+     ]
+    },
+    {
+     "heading": "hb_states_2",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_states_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_states_2_2"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_states_2_3"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_states_2_4"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_states_2_5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "hb_writing_title",
+   "blurb": "hb_writing_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_writing_1",
+     "lines": [
+      {
+       "kind": "do",
+       "key": "hb_writing_1_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_writing_1_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_writing_1_3"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_writing_1_4"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_writing_1_5"
+      }
+     ]
+    },
+    {
+     "heading": "hb_writing_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_writing_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_writing_2_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_writing_2_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "laws",
+   "title": "hb_laws_title",
+   "blurb": "hb_laws_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_laws_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_laws_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_1_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_laws_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_laws_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_2_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_2_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_2_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_laws_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_laws_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_3_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_3_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_3_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_laws_4",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_laws_4_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_laws_4_2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wcag",
+   "title": "hb_wcag_title",
+   "blurb": "hb_wcag_blurb",
+   "tool": "contrast",
+   "sections": [
+    {
+     "heading": "hb_wcag_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_wcag_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_1_4"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_1_5"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_1_6"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_1_7"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_1_8"
+      }
+     ]
+    },
+    {
+     "heading": "hb_wcag_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_wcag_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_2_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_2_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_2_4"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_2_5"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_2_6"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_2_7"
+      }
+     ]
+    },
+    {
+     "heading": "hb_wcag_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_wcag_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_3_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_3_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_3_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_wcag_4",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_wcag_4_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_wcag_4_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_wcag_4_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "review",
+   "title": "hb_review_title",
+   "blurb": "hb_review_blurb",
+   "tool": "checklist",
+   "sections": [
+    {
+     "heading": "hb_review_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_review_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_review_1_2"
+      }
+     ]
+    },
+    {
+     "heading": "hb_review_2",
+     "lines": [
+      {
+       "kind": "do",
+       "key": "hb_review_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_review_2_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_review_2_3"
+      },
+      {
+       "kind": "avoid",
+       "key": "hb_review_2_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_review_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_review_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_review_3_2"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "build": [
+  {
+   "id": "a11y-code",
+   "title": "hb_a11y_code_title",
+   "blurb": "hb_a11y_code_blurb",
+   "tool": null,
+   "sections": [
+    {
+     "heading": "hb_a11y_code_1",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_a11y_code_1_1"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_a11y_code_1_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_a11y_code_1_3"
+      },
+      {
+       "kind": "do",
+       "key": "hb_a11y_code_1_4"
+      },
+      {
+       "kind": "do",
+       "key": "hb_a11y_code_1_5"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_a11y_code_1_6"
+      },
+      {
+       "kind": "do",
+       "key": "hb_a11y_code_1_7"
+      }
+     ]
+    },
+    {
+     "heading": "hb_a11y_code_2",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_a11y_code_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_a11y_code_2_2"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_a11y_code_2_3"
+      },
+      {
+       "kind": "do",
+       "key": "hb_a11y_code_2_4"
+      },
+      {
+       "kind": "do",
+       "key": "hb_a11y_code_2_5"
+      }
+     ]
+    },
+    {
+     "heading": "hb_a11y_code_3",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_a11y_code_3_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_a11y_code_3_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_a11y_code_3_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "performance",
+   "title": "hb_performance_title",
+   "blurb": "hb_performance_blurb",
+   "tool": "web",
+   "sections": [
+    {
+     "heading": "hb_performance_1",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_performance_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_performance_1_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_performance_1_3"
+      },
+      {
+       "kind": "do",
+       "key": "hb_performance_1_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_performance_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_performance_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_performance_2_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_performance_2_3"
+      },
+      {
+       "kind": "do",
+       "key": "hb_performance_2_4"
+      },
+      {
+       "kind": "do",
+       "key": "hb_performance_2_5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "responsive",
+   "title": "hb_responsive_title",
+   "blurb": "hb_responsive_blurb",
+   "tool": "screen",
+   "sections": [
+    {
+     "heading": "hb_responsive_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_responsive_1_1"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_responsive_1_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_responsive_1_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_responsive_2",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_responsive_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_responsive_2_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_responsive_2_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "api",
+   "title": "hb_api_title",
+   "blurb": "hb_api_blurb",
+   "tool": "api",
+   "sections": [
+    {
+     "heading": "hb_api_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_api_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_api_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_api_1_3"
+      },
+      {
+       "kind": null,
+       "key": "hb_api_1_4"
+      }
+     ]
+    },
+    {
+     "heading": "hb_api_2",
+     "lines": [
+      {
+       "kind": "rule",
+       "key": "hb_api_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_api_2_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_api_2_3"
+      },
+      {
+       "kind": "rule",
+       "key": "hb_api_2_4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tokens",
+   "title": "hb_tokens_title",
+   "blurb": "hb_tokens_blurb",
+   "tool": "palette",
+   "sections": [
+    {
+     "heading": "hb_tokens_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_tokens_1_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_tokens_1_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_tokens_1_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_tokens_2",
+     "lines": [
+      {
+       "kind": "do",
+       "key": "hb_tokens_2_1"
+      },
+      {
+       "kind": "do",
+       "key": "hb_tokens_2_2"
+      },
+      {
+       "kind": "do",
+       "key": "hb_tokens_2_3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "release",
+   "title": "hb_release_title",
+   "blurb": "hb_release_blurb",
+   "tool": "device",
+   "sections": [
+    {
+     "heading": "hb_release_1",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_release_1_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_release_1_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_release_1_3"
+      }
+     ]
+    },
+    {
+     "heading": "hb_release_2",
+     "lines": [
+      {
+       "kind": null,
+       "key": "hb_release_2_1"
+      },
+      {
+       "kind": null,
+       "key": "hb_release_2_2"
+      },
+      {
+       "kind": null,
+       "key": "hb_release_2_3"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "groups": {
+  "become": "hb_group_become",
+  "process": "hb_group_become",
+  "masters": "hb_group_become",
+  "rams": "hb_group_become",
+  "research": "hb_group_research",
+  "interviews": "hb_group_research",
+  "usability": "hb_group_research",
+  "synthesis": "hb_group_research",
+  "metrics": "hb_group_research",
+  "wcag": "hb_group_a11y",
+  "review": "hb_group_a11y",
+  "a11y-code": "hb_group_build",
+  "responsive": "hb_group_build",
+  "performance": "hb_group_build",
+  "api": "hb_group_build",
+  "tokens": "hb_group_ship",
+  "release": "hb_group_ship"
+ },
+ "defaultGroup": "hb_group_apply",
+ "checklist": [
+  [
+   "ck_purpose",
+   "ck_purpose_1",
+   "ck_purpose_2",
+   "ck_purpose_3"
+  ],
+  [
+   "ck_layout",
+   "ck_layout_1",
+   "ck_layout_2",
+   "ck_layout_3",
+   "ck_layout_4"
+  ],
+  [
+   "ck_text",
+   "ck_text_1",
+   "ck_text_2",
+   "ck_text_3",
+   "ck_text_4"
+  ],
+  [
+   "ck_colour",
+   "ck_colour_1",
+   "ck_colour_2",
+   "ck_colour_3"
+  ],
+  [
+   "ck_touch",
+   "ck_touch_1",
+   "ck_touch_2",
+   "ck_touch_3"
+  ],
+  [
+   "ck_states",
+   "ck_states_1",
+   "ck_states_2",
+   "ck_states_3"
+  ],
+  [
+   "ck_reader",
+   "ck_reader_1",
+   "ck_reader_2",
+   "ck_reader_3",
+   "ck_reader_4"
+  ]
+ ]
+}

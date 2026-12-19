@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- The grid overlay: drawn over other apps while the person has it switched on, stopped from its notification. -->
+  <!-- Device info reads the connection type and address; granted at install, no prompt. -->
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <application>
+    <service android:name="expo.modules.blueprintnative.GridService" android:exported="false"
+        android:foregroundServiceType="specialUse">
+      <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+          android:value="Draws a layout grid over other apps so designers can check spacing and alignment on real screens. Runs only while the user has the grid switched on; stop it from the notification."/>
+    </service>
+  </application>
+</manifest>
