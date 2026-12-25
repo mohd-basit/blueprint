@@ -44,7 +44,13 @@
     "plugins": [
       "expo-font",
       "expo-localization",
-      "./plugins/with-local-http"
+      "./plugins/with-local-http",
+      [
+        "./plugins/with-play",
+        {
+          "id": "com.mohdbasit.blueprint"
+        }
+      ]
     ]
   }
 }
